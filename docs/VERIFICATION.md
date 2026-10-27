@@ -52,3 +52,11 @@ Both resources now have all 39 standard weapon forms and 13 armor/shield forms i
 
 Six box tiers from Common to Unique select the weighted rarity for one main reward. Box types use the established chest category groups; creature, theme, and category filters still apply to the main item. The existing chest bonus probabilities supply at most one optional potion, ammunition, scroll, gem, or Skill Book. There is no miscellaneous draw, gold, or lock DC. `npm run check` passes seven test files, the full data audit, and the production build. `npm run test:ui` passes 96 layout combinations across 16 tools at 320, 390, and 1366 pixels in both themes, including a Loot Box opening, with no browser errors.
 
+## Arcana Unleashed catalog update (October 16, 2026)
+
+The 33 supplied spell versions replace any namesake across spell levels, preserving the supplied mechanics and tagging their source Arcana Unleashed. The item catalog adds 47 listed magic items; Potion of Dragon's Breath replaces the earlier multi-rarity entry. The two supplied Artifact items use the application's Unique rarity. Names, rarities, supplied attunement flags, source, and suggested type/theme/category tags are recorded; no unsupplied item mechanics were added. The first damaged table row was interpreted as a Common Necklace of the Beastly Familiar (Azurite). `npm run check` passes 34 tests, full data audit (6,279 items; 1,013 spells), and production build.
+
+## Ocular Arts and Non Midan filters (October 26, 2026)
+
+The 60 ocular Art families produce 360 F–S entries and 60 Uncommon Skill Books. Gazes and Evil Eyes are Magic Attack Arts, activated Eyes are Boost Arts, and sight abilities are Passive Arts. Non Midan excludes System categories and System-specific names across Shops, Loot Boxes (main and extras), and dungeon reward cards. The General Store and Magic Shop presets both select Skill Books; the Non Midan setting takes precedence. `npm run check` passes 37 tests, the audit (6,699 items), and the production build. `npm run test:ui` passes 96 layout checks across 16 tools at 320, 390, and 1366 pixels in both themes and the new Non Midan/preset interactions with no browser errors.
+

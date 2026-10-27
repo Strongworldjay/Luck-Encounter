@@ -1,5 +1,6 @@
 // New Art families are declared once here. Rank entries and their single Skill Book
 // are derived from the same family instead of maintaining parallel loot lists.
+import { OCULAR_ART_FAMILIES } from './ocularArts.js';
 const RANKS = ['F', 'D', 'C', 'B', 'A', 'S'];
 const RARITY_BY_RANK = {
   F: 'Common', D: 'Uncommon', C: 'Rare',
@@ -111,6 +112,7 @@ export const NEW_ART_FAMILIES = [
   ...transformations('Mythical', mythical, 'B'),
   ...transformations('Primordial', primordial, 'A'),
   ...standard('PassiveArt', passives),
+  ...OCULAR_ART_FAMILIES,
 ];
 
 export const NEW_ART_ITEMS = NEW_ART_FAMILIES.flatMap(({ name, category, themes, types, firstRank, bookRarity }) =>

@@ -23,9 +23,9 @@ const expected = [
 ];
 
 test('all requested Art families exist exactly once and have the correct rank floor', () => {
-  assert.equal(NEW_ART_FAMILIES.length, 69);
-  assert.equal(NEW_ART_ITEMS.length, 328);
-  assert.deepEqual(NEW_ART_FAMILIES.map((family) => family.name), expected);
+  assert.equal(NEW_ART_FAMILIES.length, 129);
+  assert.equal(NEW_ART_ITEMS.length, 688);
+  assert.deepEqual(NEW_ART_FAMILIES.slice(0, expected.length).map((family) => family.name), expected);
   assert.equal(new Set(expected).size, expected.length);
   for (const family of NEW_ART_FAMILIES) {
     const variants = NEW_ART_ITEMS.filter((item) => item.name.startsWith(`${family.name} `));
@@ -45,7 +45,7 @@ test('one correctly rated Skill Book exists for every new Art family', () => {
     assert.deepEqual(matching[0].types, family.types);
     assert(family.themes.every((theme) => matching[0].themes.includes(theme)));
   }
-  assert.equal(books.length, 182);
+  assert.equal(books.length, 242);
 });
 
 test('higher-rarity Skill Books remain eligible in chest and matching crystal pools', () => {

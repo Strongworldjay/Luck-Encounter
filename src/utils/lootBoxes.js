@@ -4,11 +4,16 @@ import { SPECIAL_DROPS } from '../config/chests.js';
 import { chestPools } from './chestPools.js';
 import { drawItem } from './items.js';
 import { weightedKey } from './random.js';
+import { isMidanExclusive } from '../data/items/midan.js';
 
 export function lootBoxPools(entries, filters, type) {
   if (!Object.hasOwn(CHEST_GROUPS, type)) return { main: [], bonus: {} };
   const { main, bonus } = chestPools(entries, filters, type);
-  return { main: main.filter((item) => item.category !== 'Misc' && item.category !== 'SkillBook'), bonus };
+  const eligible = (item) => !filters.nonMidan || !isMidanExclusive(item);
+  return {
+    main: main.filter((item) => item.category !== 'Misc' && item.category !== 'SkillBook' && eligible(item)),
+    bonus: Object.fromEntries(Object.entries(bonus).map(([category, items]) => [category, items.filter(eligible)])),
+  };
 }
 
 export function openLootBox(entries, { rarity, type, filters }, random = Math.random) {

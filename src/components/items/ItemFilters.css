@@ -9,3 +9,4 @@
 .tag-select__chosen button { border:1px solid var(--border); border-radius:6px; padding:5px 8px; background:var(--elevated); color:var(--primary); cursor:pointer; }
 .filter-help { margin:0; color:var(--muted); font-size:.86rem; line-height:1.6; }
 .filter-summary { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:.8rem; line-height:1.5; padding:8px 0; color:var(--muted); }.filter-summary span { overflow-wrap:anywhere; }
+label.filter-help { display:flex; align-items:center; gap:8px; cursor:pointer; }

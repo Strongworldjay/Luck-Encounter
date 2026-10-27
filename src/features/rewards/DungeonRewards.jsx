@@ -9,7 +9,7 @@ import ItemFilters, { FilterSummary } from '../../components/items/ItemFilters.j
 import './DungeonRewards.css';
 const initialFilters = () => {
   const saved = readStorage('hoard-reward-filters', {});
-  return { ...EMPTY_FILTERS, ...Object.fromEntries(['categories', 'types', 'themes', 'rarities'].map((key) => [key, Array.isArray(saved?.[key]) ? saved[key] : []])) };
+  return { ...EMPTY_FILTERS, ...Object.fromEntries(['categories', 'types', 'themes', 'rarities'].map((key) => [key, Array.isArray(saved?.[key]) ? saved[key] : []])), nonMidan: saved?.nonMidan === true };
 };
 export default function DungeonRewards({ state, onStateChange }) {
   const { entries } = useItemCatalog(); const [open, setOpen] = useState(false);
@@ -20,7 +20,7 @@ export default function DungeonRewards({ state, onStateChange }) {
   const luck = Number.isFinite(Number(state.luck)) ? Number(state.luck) : 0;
   const totalLuck = luck + (difficulty?.luck ?? 0);
   const update = (next) => onStateChange((current) => ({ ...current, ...next }));
-  const updateFilters = (next) => { setFilters(next); writeStorage('hoard-reward-filters', next); };
+  const updateFilters = (next) => { setFilters(next); writeStorage('hoard-reward-filters', next); update({ cards: [], selected: null }); };
   const draw = () => update({ selected: null, cards: drawItems(pool, 3, { rarity: () => getRewardRarity(Math.floor(Math.random() * 100) + 1 + totalLuck).name }) });
   return <section className="rewards-page" aria-label="Dungeon rewards">
     <header className="rewards-header">
@@ -29,7 +29,8 @@ export default function DungeonRewards({ state, onStateChange }) {
       <div className="rewards-controls">
         <label>Character’s Luck<input type="number" inputMode="numeric" min="-10000" max="10000" value={state.luck} onChange={(event) => update({ luck: event.target.value === '' ? '' : Math.max(-10000, Math.min(10000, Number(event.target.value) || 0)) })} /></label>
         <div className="rewards-total"><span>Total Luck</span><strong>{totalLuck >= 0 ? '+' : ''}{totalLuck}</strong></div>
-        <button className="app-btn" onClick={() => setOpen(true)}>Filters{filters.categories.length + filters.types.length + filters.themes.length > 0 ? ' •' : ''}</button>
+        <label className="rewards-non-midan"><input type="checkbox" checked={filters.nonMidan} onChange={(event) => updateFilters({ ...filters, nonMidan: event.target.checked })} />Non Midan</label>
+        <button className="app-btn" onClick={() => setOpen(true)}>Filters{filters.nonMidan || filters.categories.length + filters.types.length + filters.themes.length > 0 ? ' •' : ''}</button>
       </div>
       <div className="dungeon-difficulty" role="group" aria-label="Dungeon class">{DUNGEON_DIFFICULTIES.map(({ id, luck }) => <button key={id} aria-pressed={state.dungeon === id} onClick={() => update({ dungeon: id })}><strong>{id}</strong><span>{luck >= 0 ? '+' : ''}{luck} Luck</span></button>)}</div>
       <FilterSummary filters={filters} onClear={() => updateFilters({ ...EMPTY_FILTERS })} />
@@ -39,6 +40,6 @@ export default function DungeonRewards({ state, onStateChange }) {
       {!state.cards.length && <p className="rewards-status" aria-live="polite">{!count ? 'No rewards match these filters. Clear a filter to draw again.' : `${count.toLocaleString()} possible rewards`}</p>}
     </div>
     <footer className="rewards-dock"><button className="app-btn app-btn--primary" disabled={!count} onClick={draw}>✦ Draw reward cards</button><button className="app-btn" disabled={!state.cards.length} onClick={() => update({ cards: [], selected: null })}>Clear cards</button></footer>
-    {open && <ItemFilters filters={filters} onChange={updateFilters} onClose={() => setOpen(false)} count={count} categories={REWARD_ITEM_TYPES} />}
+    {open && <ItemFilters filters={filters} onChange={updateFilters} onClose={() => setOpen(false)} count={count} categories={REWARD_ITEM_TYPES} includeNonMidan />}
   </section>;
 }

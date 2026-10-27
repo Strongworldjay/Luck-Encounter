@@ -4,6 +4,7 @@ import { createSkillBooks } from './skillBooks.js';
 import { NEW_ART_ITEMS } from './newArts.js';
 import { RESOURCE_EQUIPMENT } from './resourceEquipment.js';
 import { ARCANA_UNLEASHED_ITEMS } from './arcanaUnleashed.js';
+import { isMidanExclusive } from './midan.js';
 const itemKey = (name) => name.normalize('NFKC').replace(/[’‘]/g, "'").trim().toLowerCase();
 const arcanaItemNames = new Set(ARCANA_UNLEASHED_ITEMS.map((item) => itemKey(item.name)));
 const sourceItems = [...catalog, ...NEW_ART_ITEMS, ...RESOURCE_EQUIPMENT]
@@ -28,10 +29,11 @@ export function toEntries(items = ITEMS) {
   return items.filter((item) => item.available !== false).flatMap((item) =>
     item.variants.map((variant) => ({ ...item, ...variant, itemId: item.id, entryId: `${item.id}:${variant.category}:${variant.rarity}` })));
 }
-export const EMPTY_FILTERS = { query: '', categories: [], types: [], themes: [], rarities: [] };
+export const EMPTY_FILTERS = { query: '', categories: [], types: [], themes: [], rarities: [], nonMidan: false };
 export function matchesItem(item, filters = EMPTY_FILTERS) {
   const query = (filters.query ?? '').trim().toLowerCase();
-  return (!query || item.name.toLowerCase().includes(query))
+  return (!filters.nonMidan || !isMidanExclusive(item))
+    && (!query || item.name.toLowerCase().includes(query))
     && (!filters.types?.length || filters.types.some((type) => item.types.includes(type)))
     && (!filters.themes?.length || filters.themes.some((theme) => item.themes.includes(theme)))
     && item.variants.some((variant) => (!filters.categories?.length || filters.categories.includes(variant.category))

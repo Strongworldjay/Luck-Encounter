@@ -7,6 +7,7 @@ const SHOP_EXCLUDED = new Set(['WeaponArt','MagicArt','BoostArt','PassiveArt','M
 export const SHOP_ITEM_CATEGORIES = ITEM_CATEGORIES.filter((category) => !SHOP_EXCLUDED.has(category));
 export const SHOP_PRESETS = {
   'All Items': SHOP_ITEM_CATEGORIES,
+  'General Store': SHOP_ITEM_CATEGORIES,
   'Magic Shop': ['Grimoire','WondrousItem','Wand','Rod','Staff','Robe','Cloak','Scrolls','Potion','SkillBook'],
   'Jewelry Shop': ['Ring','Helmet','Gauntlet','Gems','Necklace'],
   'Weapon Store': WEAPONS,
