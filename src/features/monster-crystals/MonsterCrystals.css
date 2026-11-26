@@ -1,6 +1,8 @@
 .monster-crystals-page .mc-builder { display:grid; grid-template-columns:1.2fr 1fr 90px auto; gap:14px; align-items:end; padding:22px; background:var(--surface); border:1px solid var(--border); border-radius:16px; }
 .monster-crystals-page .mc-builder label { display:grid; gap:7px; min-width:0; font-size:.8rem; font-weight:700; }
 .monster-crystals-page .mc-builder :is(select,input) { width:100%; }
+.monster-crystals-page .mc-builder .mc-inventor { display:flex; align-items:center; gap:8px; cursor:pointer; }
+.monster-crystals-page .mc-inventor input { width:auto; }
 .monster-crystals-page .mc-builder-note { grid-column:1/-1; margin:0; color:var(--muted); font-size:.83rem; }
 .monster-crystals-page .mc-odds { padding:16px 0; color:var(--muted); line-height:1.65; font-size:.87rem; }
 .monster-crystals-page .mc-odds summary { color:var(--primary); cursor:pointer; min-height:44px; padding:10px 0; }

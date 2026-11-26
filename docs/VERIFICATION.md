@@ -60,3 +60,7 @@ The 33 supplied spell versions replace any namesake across spell levels, preserv
 
 The 60 ocular Art families produce 360 F–S entries and 60 Uncommon Skill Books. Gazes and Evil Eyes are Magic Attack Arts, activated Eyes are Boost Arts, and sight abilities are Passive Arts. Non Midan excludes System categories and System-specific names across Shops, Loot Boxes (main and extras), and dungeon reward cards. The General Store and Magic Shop presets both select Skill Books; the Non Midan setting takes precedence. `npm run check` passes 37 tests, the audit (6,699 items), and the production build. `npm run test:ui` passes 96 layout checks across 16 tools at 320, 390, and 1366 pixels in both themes and the new Non Midan/preset interactions with no browser errors.
 
+## Inventor and Blueprints
+
+Six starter Blueprints match their counterparts' rarities. Tests verify that shop and card pools, chests, and crystal pools exclude them by default, and a Blueprint-only Loot Box opens only when Inventor is enabled. `npm run check` passes 40 tests, the catalog audit (6,705 items), and the production build. `npm run test:ui` passes 96 layout checks across 16 tools and verifies that enabling Inventor and selecting Blueprints adds two to the visible filter count, permits a Blueprint reward, and blocks that reward when Inventor is turned off again.
+

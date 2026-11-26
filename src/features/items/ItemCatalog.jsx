@@ -3,7 +3,7 @@ import { useItemCatalog } from '../../hooks/useItemCatalog.js';
 import { EMPTY_FILTERS, categoryLabel, rarityLabel, matchesItem } from '../../data/items/index.js';
 import { CREATURE_TYPES, ITEM_THEMES } from '../../data/items/taxonomy.js';
 import ItemTags from '../../components/items/ItemTags.jsx';
-import ItemFilters, { FilterSummary, TagSelect } from '../../components/items/ItemFilters.jsx';
+import ItemFilters, { ItemFilterButton, FilterSummary, TagSelect } from '../../components/items/ItemFilters.jsx';
 import Modal from '../../components/ui/Modal.jsx';
 import { downloadJson } from '../../utils/files.js';
 import './ItemCatalog.css';
@@ -19,7 +19,7 @@ export default function ItemCatalog() {
   const update = (next) => { setFilters(next); setPage(1); };
   return <section className="catalog-page tool-page">
     <header className="tool-heading"><div><span className="eyebrow">THE REMARKABLE HOARD</span><h1>Item catalog</h1><p>Every item, one place. Find the right reward for your adventure.</p></div><button className="app-btn" onClick={() => downloadJson('item-catalog.json', items)}>Export catalog</button></header>
-    <div className="catalog-toolbar"><input type="search" aria-label="Search items" placeholder="Search item names…" value={filters.query} onChange={(event) => update({ ...filters, query: event.target.value })} /><button className="app-btn" onClick={() => setOpen(true)}>Filters</button><label><input type="checkbox" checked={reviewOnly} onChange={(event) => { setReviewOnly(event.target.checked); setPage(1); }} />Review broad suggestions</label></div>
+    <div className="catalog-toolbar"><input type="search" aria-label="Search items" placeholder="Search item names…" value={filters.query} onChange={(event) => update({ ...filters, query: event.target.value })} /><ItemFilterButton filters={filters} onClick={() => setOpen(true)} /><label><input type="checkbox" checked={reviewOnly} onChange={(event) => { setReviewOnly(event.target.checked); setPage(1); }} />Review broad suggestions</label></div>
     <FilterSummary filters={filters} onClear={() => update({ ...EMPTY_FILTERS })} />
     <div className="catalog-pagination"><span>{matching.length.toLocaleString()} unique items</span><div><button className="app-btn" disabled={safePage === 1} onClick={() => setPage(safePage - 1)}>Previous</button><span>{safePage} / {pages}</span><button className="app-btn" disabled={safePage === pages} onClick={() => setPage(safePage + 1)}>Next</button></div></div>
     {message && <p role="status">{message}</p>}

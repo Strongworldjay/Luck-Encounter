@@ -24,6 +24,7 @@ const CATEGORY_PRICE_GROUPS = {
   utilityArtsMagic: [
     "TreasureMap",
     "SkillBook",
+    "Blueprint",
     "Misc",
     "Keys",
     "Rod",

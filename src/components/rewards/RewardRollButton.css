@@ -1,0 +1,2 @@
+.app-btn.reward-roll-button { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; }
+.reward-reroll-badge { display:inline-flex; align-items:center; gap:.2rem; padding:.12rem .35rem; border:1px solid currentColor; border-radius:999px; font-size:.72rem; line-height:1.1; font-variant-numeric:tabular-nums; white-space:nowrap; }

@@ -42,6 +42,7 @@ export default function MonsterCrystals() {
   const { entries } = useItemCatalog();
   const [type, setType] = useState('Aberration'); const [rarity, setRarity] = useState('Common');
   const [quantity, setQuantity] = useState('1');
+  const [inventor, setInventor] = useState(false);
   const [queue, setQueue] = useState(loadQueue); const queueRef = useRef(queue);
   const [message, setMessage] = useState('');
   const commit = (next) => {
@@ -61,13 +62,13 @@ export default function MonsterCrystals() {
     const current = queueRef.current.find((entry) => entry.id === id);
     if (!current || current.status !== 'pending') return;
     // Resolve outside React state updaters: Strict Mode must never roll twice.
-    const result = openMonsterCrystal(entries, current);
+    const result = openMonsterCrystal(entries, { ...current, inventor });
     if (result.status === 'unavailable') { setMessage('No eligible rewards are available. This crystal has not been consumed.'); return; }
     setMessage(result.status === 'destroyed' ? `${rarityLabel(current.rarity)} ${current.type} crystal shattered. Nothing inside.` : `${rarityLabel(current.rarity)} ${current.type} crystal yielded ${result.item.name}.`);
     commit(queueRef.current.map((entry) => entry.id === id ? { ...entry, ...result } : entry));
   };
   const pending = queue.filter((entry) => entry.status === 'pending').length;
-  const pools = crystalPools(entries, { type, rarity });
+  const pools = crystalPools(entries, { type, rarity, inventor });
   const candidates = new Set([...pools.matching, ...pools.neutral].map((item) => item.itemId)).size;
   return <section className="monster-crystals-page tool-page">
     <header className="tool-heading"><div><span className="eyebrow">PLAYER TOOLS</span><h1>Monster crystals</h1><p>Gather your crystals. Open them one at a time to discover what survived.</p></div></header>
@@ -76,6 +77,7 @@ export default function MonsterCrystals() {
       <label>Crystal rarity<select value={rarity} onChange={(event) => setRarity(event.target.value)}>{RARITIES.map((value) => <option key={value} value={value}>{rarityLabel(value)}</option>)}</select></label>
       <label>Quantity<input type="number" min="1" max="50" step="1" value={quantity} onChange={(event) => setQuantity(event.target.value)} required /></label>
       <button className="app-btn app-btn--primary" disabled={!candidates || queue.length >= MAX_CRYSTALS}>Add to queue</button>
+      <label className="mc-inventor"><input type="checkbox" checked={inventor} onChange={(event) => setInventor(event.target.checked)} /> Inventor</label>
       <p className="mc-builder-note">{percent(MONSTER_CRYSTAL_RULES[rarity].destructionChance)} chance of shattering with nothing · {candidates.toLocaleString()} eligible items</p>
     </form>
     <details className="mc-odds"><summary>How crystal rewards work &amp; rarity odds</summary>

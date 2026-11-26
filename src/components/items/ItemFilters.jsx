@@ -17,10 +17,25 @@ export function TagSelect({ label, options, selected, onChange, format = (value)
     {!filtered.length && <p className="muted">No matching tags.</p>}
   </fieldset>;
 }
-export default function ItemFilters({ filters, onChange, onClose, count, categories = ITEM_CATEGORIES, includeRarity = false, includeNonMidan = false, help = 'Choose any matching tag within each group. Selected groups are combined. An empty group includes everything.' }) {
+function filterLabels(filters) {
+  return [
+    ...(filters.nonMidan ? ['Non Midan'] : []), ...(filters.inventor ? ['Inventor'] : []),
+    ...filters.categories.map(categoryLabel), ...filters.types, ...filters.themes, ...filters.rarities.map(rarityLabel),
+  ];
+}
+
+export function ItemFilterButton({ filters, onClick, label = 'Filters' }) {
+  const count = filterLabels(filters).length;
+  return <button type="button" className="app-btn item-filter-button" aria-description={count ? `${count} active ${count === 1 ? 'filter' : 'filters'}` : undefined} onClick={onClick}>
+    {label}{count > 0 && <span className="item-filter-count" aria-hidden="true">{count}</span>}
+  </button>;
+}
+
+export default function ItemFilters({ filters, onChange, onClose, count, categories = ITEM_CATEGORIES, includeRarity = false, includeNonMidan = false, includeInventor = false, help = 'Choose any matching tag within each group. Selected groups are combined. An empty group includes everything.' }) {
   return <Modal title="Item filters" onClose={onClose} footer={<><span className="muted">{count.toLocaleString()} matching items</span><button className="app-btn" onClick={() => onChange({ ...EMPTY_FILTERS })}>Reset filters</button><button className="app-btn app-btn--primary" onClick={onClose}>Done</button></>}>
     <p className="filter-help">{help}</p>
     {includeNonMidan && <label className="filter-help"><input type="checkbox" checked={Boolean(filters.nonMidan)} onChange={(event) => onChange({ ...filters, nonMidan: event.target.checked })} /> Non Midan — exclude System rewards, Arts, Skill Books, Mana, Stamina, and Midan-only items</label>}
+    {includeInventor && <label className="filter-help"><input type="checkbox" checked={Boolean(filters.inventor)} onChange={(event) => onChange({ ...filters, inventor: event.target.checked })} /> Inventor — allow Blueprint rewards</label>}
     <TagSelect label="Categories" options={categories} selected={filters.categories} format={categoryLabel} onChange={(categories) => onChange({ ...filters, categories })} />
     <TagSelect label="Creature types" options={CREATURE_TYPES} selected={filters.types} onChange={(types) => onChange({ ...filters, types })} />
     <TagSelect label="Themes" options={ITEM_THEMES} selected={filters.themes} onChange={(themes) => onChange({ ...filters, themes })} />
@@ -28,6 +43,6 @@ export default function ItemFilters({ filters, onChange, onClose, count, categor
   </Modal>;
 }
 export function FilterSummary({ filters, onClear }) {
-  const labels = [...(filters.nonMidan ? ['Non Midan'] : []), ...filters.categories.map(categoryLabel), ...filters.types, ...filters.themes, ...filters.rarities.map(rarityLabel)];
+  const labels = filterLabels(filters);
   return labels.length ? <div className="filter-summary"><span>{labels.join(' · ')}</span><button className="text-btn" onClick={onClear}>Reset</button></div> : null;
 }

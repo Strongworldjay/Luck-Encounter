@@ -137,6 +137,7 @@ export const CREATURE_TYPES = [
 export const ITEM_CATEGORIES = [
   "Ammunition",
   "Axe",
+  "Blueprint",
   "BoostArt",
   "Boots",
   "Bow",

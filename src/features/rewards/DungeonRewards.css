@@ -8,5 +8,5 @@
 @media(min-width:721px) and (max-height:760px) { .rewards-header { padding-top:16px; }.rewards-header h1 { font-size:2rem; margin-bottom:12px; }.rewards-controls { margin-bottom:12px; }.reward-stage { min-height:auto; padding-block:12px; } }
 @media(max-width:360px) { .rewards-controls { gap:8px; }.rewards-controls label { min-width:0; font-size:.7rem; }.rewards-controls input { width:100px; }.rewards-total { min-width:58px; }.rewards-controls>.app-btn { padding-inline:12px; } }
 .rewards-controls { flex-wrap:wrap; }
-.rewards-controls .rewards-non-midan { display:flex; align-items:center; gap:6px; min-height:40px; white-space:nowrap; cursor:pointer; }
-.rewards-controls .rewards-non-midan input { width:auto; }
+.rewards-controls .rewards-mode { display:flex; align-items:center; gap:6px; min-height:40px; white-space:nowrap; cursor:pointer; }
+.rewards-controls .rewards-mode input { width:auto; }
