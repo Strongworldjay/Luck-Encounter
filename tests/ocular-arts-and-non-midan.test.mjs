@@ -10,12 +10,12 @@ import { lootBoxPools, openLootBox } from '../src/utils/lootBoxes.js';
 
 const entries = toEntries();
 
-test('all 60 ocular Art families have six ranks and one matching Skill Book', () => {
-  assert.equal(OCULAR_ART_FAMILIES.length, 60);
+test('all 59 ocular Art families have six ranks and one matching Skill Book', () => {
+  assert.equal(OCULAR_ART_FAMILIES.length, 59);
   assert.equal(OCULAR_ART_FAMILIES.filter((art) => art.category === 'MagicArt').length, 15);
   assert.equal(OCULAR_ART_FAMILIES.filter((art) => art.category === 'BoostArt').length, 30);
-  assert.equal(OCULAR_ART_FAMILIES.filter((art) => art.category === 'PassiveArt').length, 15);
-  assert.equal(new Set(OCULAR_ART_FAMILIES.map((art) => art.name)).size, 60);
+  assert.equal(OCULAR_ART_FAMILIES.filter((art) => art.category === 'PassiveArt').length, 14);
+  assert.equal(new Set(OCULAR_ART_FAMILIES.map((art) => art.name)).size, 59);
   for (const art of OCULAR_ART_FAMILIES) {
     const ranks = NEW_ART_ITEMS.filter((item) => item.name.startsWith(`${art.name} `));
     assert.deepEqual(ranks.map((item) => item.name), ['F','D','C','B','A','S'].map((rank) => `${art.name} ${rank}`), art.name);

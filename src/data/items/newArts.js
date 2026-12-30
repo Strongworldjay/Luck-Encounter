@@ -10,11 +10,7 @@ const RARITY_BY_RANK = {
 const magic = [
   ['Blood Manipulation: Shield', ['Blood', 'Flesh']],
   ['Blood Manipulation: Tendrils', ['Blood', 'Organic']],
-  ['Blood Manipulation: Bound Wounds', ['Blood', 'Flesh']],
-  ['Hellfire Winds', ['Infernal', 'Wind']],
   ['Hellfire Spire', ['Infernal', 'Lava']],
-  ['Misty Day', ['Mist', 'Fog']],
-  ['Shattering', ['Stone', 'Chaos']],
 ];
 const weapon = [
   ['Pebble Shot', ['Stone', 'Earth']],
@@ -57,7 +53,6 @@ const draconic = [
   ['Red Dragon', ['Lava', 'Volcanic']],
   ['Blue Dragon', ['Lightning', 'Storm']],
   ['Black Dragon', ['Acidic', 'Swamp']],
-  ['White Dragon', ['Ice', 'Snow']],
   ['Green Dragon', ['Poisonous', 'Forest']],
   ['Gold Dragon', ['Gold', 'Radiant']],
   ['Silver Dragon', ['Silver', 'Ice']],

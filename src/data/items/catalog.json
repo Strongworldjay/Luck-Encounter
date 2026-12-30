@@ -95057,10 +95057,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95075,10 +95075,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95093,10 +95093,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95111,10 +95111,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95129,10 +95129,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95147,10 +95147,10 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Fiend"
     ],
     "themes": [
-      "Abyss",
+      "Chasm",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95273,11 +95273,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95291,11 +95292,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95309,11 +95311,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95327,11 +95330,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95345,11 +95349,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95363,11 +95368,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -95381,10 +95387,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95399,10 +95406,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95417,10 +95425,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95435,10 +95444,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95453,10 +95463,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95471,10 +95482,11 @@
       }
     ],
     "types": [
-      "Light"
+      "Beast"
     ],
     "themes": [
-      "Spirit",
+      "Light",
+      "Insect",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -95489,11 +95501,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95507,11 +95520,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95525,11 +95539,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95543,11 +95558,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95561,11 +95577,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95579,11 +95596,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Stone",
-      "Ocean"
+      "Ocean",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -95597,10 +95615,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95615,10 +95633,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95633,10 +95651,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95651,10 +95669,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95669,10 +95687,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95687,10 +95705,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95705,10 +95723,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95723,10 +95741,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95741,10 +95759,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95759,10 +95777,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95777,10 +95795,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95795,10 +95813,10 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
+      "Poisonous",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -95813,11 +95831,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95831,11 +95850,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95849,11 +95869,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95867,11 +95888,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95885,11 +95907,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95903,11 +95926,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Fiend"
     ],
     "themes": [
       "Infernal",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -95921,11 +95945,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -95939,11 +95964,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -95957,11 +95983,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -95975,11 +96002,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -95993,11 +96021,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96011,11 +96040,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Wind"
+      "Wind",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96029,10 +96059,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96047,10 +96077,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96065,10 +96095,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96083,10 +96113,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96101,10 +96131,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96119,10 +96149,10 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
-      "Thorn",
+      "Vines",
       "Forest"
     ],
     "tagBasis": "reviewed"
@@ -96137,11 +96167,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
-      "Primal"
+      "Poisonous",
+      "Primal",
+      "Insect"
     ],
     "tagBasis": "reviewed"
   },
@@ -96155,11 +96186,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
-      "Primal"
+      "Poisonous",
+      "Primal",
+      "Insect"
     ],
     "tagBasis": "reviewed"
   },
@@ -96173,11 +96205,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
-      "Primal"
+      "Poisonous",
+      "Primal",
+      "Insect"
     ],
     "tagBasis": "reviewed"
   },
@@ -96191,11 +96224,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
-      "Primal"
+      "Poisonous",
+      "Primal",
+      "Insect"
     ],
     "tagBasis": "reviewed"
   },
@@ -96209,11 +96243,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Beast"
     ],
     "themes": [
-      "Venom",
-      "Primal"
+      "Poisonous",
+      "Primal",
+      "Insect"
     ],
     "tagBasis": "reviewed"
   },
@@ -96227,11 +96262,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Hunt"
+      "Primal",
+      "Moss"
     ],
     "tagBasis": "reviewed"
   },
@@ -96245,11 +96281,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Hunt"
+      "Primal",
+      "Moss"
     ],
     "tagBasis": "reviewed"
   },
@@ -96263,11 +96300,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Hunt"
+      "Primal",
+      "Moss"
     ],
     "tagBasis": "reviewed"
   },
@@ -96281,11 +96319,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Hunt"
+      "Primal",
+      "Moss"
     ],
     "tagBasis": "reviewed"
   },
@@ -96299,11 +96338,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Beast"
     ],
     "themes": [
       "Swamp",
-      "Hunt"
+      "Primal",
+      "Moss"
     ],
     "tagBasis": "reviewed"
   },
@@ -96317,11 +96357,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -96335,11 +96376,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -96353,11 +96395,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -96371,11 +96414,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -96389,11 +96433,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Beast"
     ],
     "themes": [
-      "Ember",
-      "Primal"
+      "Ash",
+      "Primal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -96407,11 +96452,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Beast"
     ],
     "themes": [
       "Sky",
-      "Hunt"
+      "Wind",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96425,11 +96471,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Beast"
     ],
     "themes": [
       "Sky",
-      "Hunt"
+      "Wind",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96443,11 +96490,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Beast"
     ],
     "themes": [
       "Sky",
-      "Hunt"
+      "Wind",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96461,11 +96509,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Beast"
     ],
     "themes": [
       "Sky",
-      "Hunt"
+      "Wind",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96479,11 +96528,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Beast"
     ],
     "themes": [
       "Sky",
-      "Hunt"
+      "Wind",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96497,11 +96547,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Hunt"
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96515,11 +96566,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Hunt"
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96533,11 +96585,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Hunt"
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96551,11 +96604,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Hunt"
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96569,11 +96623,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Hunt"
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96587,11 +96642,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Metal",
-      "Stone"
+      "Stone",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -96605,11 +96661,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Metal",
-      "Stone"
+      "Stone",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -96623,11 +96680,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Metal",
-      "Stone"
+      "Stone",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -96641,11 +96699,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Metal",
-      "Stone"
+      "Stone",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -96659,11 +96718,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Beast"
     ],
     "themes": [
       "Metal",
-      "Stone"
+      "Stone",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -96677,11 +96737,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Ocean"
+      "Ocean",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -96695,11 +96756,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Ocean"
+      "Ocean",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -96713,11 +96775,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Ocean"
+      "Ocean",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -96731,11 +96794,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Ocean"
+      "Ocean",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -96749,11 +96813,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Ocean"
+      "Ocean",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -96767,11 +96832,11 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96785,11 +96850,11 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96803,11 +96868,11 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96821,11 +96886,11 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96839,11 +96904,11 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -96857,11 +96922,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Ocean"
+      "Ocean",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96875,11 +96941,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Ocean"
+      "Ocean",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96893,11 +96960,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Ocean"
+      "Ocean",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96911,11 +96979,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Ocean"
+      "Ocean",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96929,11 +96998,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Ocean"
+      "Ocean",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -96947,11 +97017,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Clockwork",
+      "Metal",
+      "Mechanical"
     ],
     "tagBasis": "reviewed"
   },
@@ -96965,11 +97036,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Clockwork",
+      "Metal",
+      "Mechanical"
     ],
     "tagBasis": "reviewed"
   },
@@ -96983,11 +97055,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Clockwork",
+      "Metal",
+      "Mechanical"
     ],
     "tagBasis": "reviewed"
   },
@@ -97001,11 +97074,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Clockwork",
+      "Metal",
+      "Mechanical"
     ],
     "tagBasis": "reviewed"
   },
@@ -97019,11 +97093,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Clockwork",
+      "Metal",
+      "Mechanical"
     ],
     "tagBasis": "reviewed"
   },
@@ -97037,11 +97112,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
       "Shadow",
-      "Illusion"
+      "Illusion",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -97055,11 +97131,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
       "Shadow",
-      "Illusion"
+      "Illusion",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -97073,11 +97150,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
       "Shadow",
-      "Illusion"
+      "Illusion",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -97091,11 +97169,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
       "Shadow",
-      "Illusion"
+      "Illusion",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -97109,11 +97188,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Elemental"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97127,11 +97206,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Elemental"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97145,11 +97224,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Elemental"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97163,11 +97242,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Elemental"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97181,11 +97260,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Sky",
-      "Primal"
+      "Primal",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97199,11 +97279,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Sky",
-      "Primal"
+      "Primal",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97217,11 +97298,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Sky",
-      "Primal"
+      "Primal",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97235,11 +97317,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Sky",
-      "Primal"
+      "Primal",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97253,11 +97336,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Elemental"
     ],
     "themes": [
       "Stone",
-      "Undead"
+      "Undead",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -97271,11 +97355,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Elemental"
     ],
     "themes": [
       "Stone",
-      "Undead"
+      "Undead",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -97289,11 +97374,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Elemental"
     ],
     "themes": [
       "Stone",
-      "Undead"
+      "Undead",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -97307,11 +97393,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Elemental"
     ],
     "themes": [
       "Stone",
-      "Undead"
+      "Undead",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -97325,11 +97412,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Sound"
+      "Water",
+      "Psychic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97343,11 +97431,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Sound"
+      "Water",
+      "Psychic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97361,11 +97450,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Sound"
+      "Water",
+      "Psychic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97379,11 +97469,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Sound"
+      "Water",
+      "Psychic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97397,11 +97488,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Forest"
+      "Forest",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -97415,11 +97507,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Forest"
+      "Forest",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -97433,11 +97526,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Forest"
+      "Forest",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -97451,11 +97545,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Beast"
     ],
     "themes": [
       "Storm",
-      "Forest"
+      "Forest",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -97469,11 +97564,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
-      "Healing",
-      "Fey"
+      "Radiant",
+      "Fey",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -97487,11 +97583,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
-      "Healing",
-      "Fey"
+      "Radiant",
+      "Fey",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -97505,11 +97602,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
-      "Healing",
-      "Fey"
+      "Radiant",
+      "Fey",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -97523,11 +97621,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
-      "Healing",
-      "Fey"
+      "Radiant",
+      "Fey",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -97541,11 +97640,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Blood",
-      "Thorn"
+      "Vines",
+      "Forest"
     ],
     "tagBasis": "reviewed"
   },
@@ -97559,11 +97659,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Blood",
-      "Thorn"
+      "Vines",
+      "Forest"
     ],
     "tagBasis": "reviewed"
   },
@@ -97577,11 +97678,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Blood",
-      "Thorn"
+      "Vines",
+      "Forest"
     ],
     "tagBasis": "reviewed"
   },
@@ -97595,11 +97697,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Blood",
-      "Thorn"
+      "Vines",
+      "Forest"
     ],
     "tagBasis": "reviewed"
   },
@@ -97613,11 +97716,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Glacier",
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -97631,11 +97735,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Glacier",
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -97649,11 +97754,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Glacier",
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -97667,11 +97773,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
-      "Hunt"
+      "Glacier",
+      "Ice",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -97685,11 +97792,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Mechanical",
+      "Metal",
+      "Industrial"
     ],
     "tagBasis": "reviewed"
   },
@@ -97703,11 +97811,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Mechanical",
+      "Metal",
+      "Industrial"
     ],
     "tagBasis": "reviewed"
   },
@@ -97721,11 +97830,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Mechanical",
+      "Metal",
+      "Industrial"
     ],
     "tagBasis": "reviewed"
   },
@@ -97739,11 +97849,12 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Mechanical",
+      "Metal",
+      "Industrial"
     ],
     "tagBasis": "reviewed"
   },
@@ -97757,11 +97868,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Dragon"
     ],
     "themes": [
-      "Dragon",
-      "Flame"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97775,11 +97886,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Dragon"
     ],
     "themes": [
-      "Dragon",
-      "Flame"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97793,11 +97904,11 @@
       }
     ],
     "types": [
-      "Fire"
+      "Dragon"
     ],
     "themes": [
-      "Dragon",
-      "Flame"
+      "Lava",
+      "Volcanic"
     ],
     "tagBasis": "reviewed"
   },
@@ -97811,11 +97922,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Monstrosity"
     ],
     "themes": [
       "Swamp",
-      "Stone"
+      "Stone",
+      "Poisonous"
     ],
     "tagBasis": "reviewed"
   },
@@ -97829,11 +97941,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Monstrosity"
     ],
     "themes": [
       "Swamp",
-      "Stone"
+      "Stone",
+      "Poisonous"
     ],
     "tagBasis": "reviewed"
   },
@@ -97847,11 +97960,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Monstrosity"
     ],
     "themes": [
       "Swamp",
-      "Stone"
+      "Stone",
+      "Poisonous"
     ],
     "tagBasis": "reviewed"
   },
@@ -97865,11 +97979,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Storm",
-      "Sky"
+      "Sky",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97883,11 +97998,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Storm",
-      "Sky"
+      "Sky",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97901,11 +98017,12 @@
       }
     ],
     "types": [
-      "Wind"
+      "Monstrosity"
     ],
     "themes": [
       "Storm",
-      "Sky"
+      "Sky",
+      "Wind"
     ],
     "tagBasis": "reviewed"
   },
@@ -97919,11 +98036,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Stone"
+      "Stone",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -97937,11 +98055,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Stone"
+      "Stone",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -97955,11 +98074,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Stone"
+      "Stone",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -97973,11 +98093,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Fey"
     ],
     "themes": [
       "Illusion",
-      "Spirit"
+      "Ethereal",
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -97991,11 +98112,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Fey"
     ],
     "themes": [
       "Illusion",
-      "Spirit"
+      "Ethereal",
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -98009,11 +98131,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Fey"
     ],
     "themes": [
       "Illusion",
-      "Spirit"
+      "Ethereal",
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -98027,11 +98150,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -98045,11 +98169,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -98063,11 +98188,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Undead"
     ],
     "themes": [
       "Undead",
-      "Shadow"
+      "Shadow",
+      "Darkness"
     ],
     "tagBasis": "reviewed"
   },
@@ -98081,11 +98207,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Monstrosity"
     ],
     "themes": [
-      "Sun",
-      "Sky"
+      "Radiant",
+      "Sky",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98099,11 +98226,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Monstrosity"
     ],
     "themes": [
-      "Sun",
-      "Sky"
+      "Radiant",
+      "Sky",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98117,11 +98245,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Monstrosity"
     ],
     "themes": [
-      "Sun",
-      "Sky"
+      "Radiant",
+      "Sky",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98135,10 +98264,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -98153,10 +98282,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -98171,10 +98300,10 @@
       }
     ],
     "types": [
-      "Ice"
+      "Beast"
     ],
     "themes": [
-      "Frost",
+      "Ice",
       "Primal"
     ],
     "tagBasis": "reviewed"
@@ -98189,11 +98318,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Industrial",
+      "Metal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -98207,11 +98337,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Industrial",
+      "Metal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -98225,11 +98356,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Construct"
     ],
     "themes": [
-      "Construct",
-      "Metal"
+      "Industrial",
+      "Metal",
+      "Lava"
     ],
     "tagBasis": "reviewed"
   },
@@ -98243,11 +98375,11 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Monstrosity"
     ],
     "themes": [
       "Web",
-      "Magic"
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -98261,11 +98393,11 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Monstrosity"
     ],
     "themes": [
       "Web",
-      "Magic"
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -98279,11 +98411,11 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Monstrosity"
     ],
     "themes": [
       "Web",
-      "Magic"
+      "Arcane"
     ],
     "tagBasis": "reviewed"
   },
@@ -98297,11 +98429,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Monstrosity"
     ],
     "themes": [
-      "Venom",
-      "Regeneration"
+      "Poisonous",
+      "Living",
+      "Ancient"
     ],
     "tagBasis": "reviewed"
   },
@@ -98315,11 +98448,12 @@
       }
     ],
     "types": [
-      "Poison"
+      "Monstrosity"
     ],
     "themes": [
-      "Venom",
-      "Regeneration"
+      "Poisonous",
+      "Living",
+      "Ancient"
     ],
     "tagBasis": "reviewed"
   },
@@ -98333,11 +98467,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
-      "Silence",
-      "Hunt"
+      "Shadow",
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98351,11 +98486,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Monstrosity"
     ],
     "themes": [
-      "Silence",
-      "Hunt"
+      "Shadow",
+      "Darkness",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98369,11 +98505,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Neutral"
     ],
     "themes": [
       "Space",
-      "Guardian"
+      "Arcane",
+      "Order"
     ],
     "tagBasis": "reviewed"
   },
@@ -98387,11 +98524,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Neutral"
     ],
     "themes": [
       "Space",
-      "Guardian"
+      "Arcane",
+      "Order"
     ],
     "tagBasis": "reviewed"
   },
@@ -98405,11 +98543,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Monstrosity"
     ],
     "themes": [
       "Stone",
-      "Primal"
+      "Primal",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -98423,11 +98562,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Monstrosity"
     ],
     "themes": [
       "Stone",
-      "Primal"
+      "Primal",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -98441,11 +98581,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Rebirth"
+      "Lava",
+      "Radiant",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98459,11 +98600,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Flame",
-      "Rebirth"
+      "Lava",
+      "Radiant",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98477,11 +98619,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Celestial"
     ],
     "themes": [
-      "Moon",
-      "Spirit"
+      "Ice",
+      "Celestial",
+      "Ethereal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98495,11 +98638,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Celestial"
     ],
     "themes": [
-      "Moon",
-      "Spirit"
+      "Ice",
+      "Celestial",
+      "Ethereal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98513,11 +98657,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Forest",
-      "Guardian"
+      "Roots",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98531,11 +98676,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Forest",
-      "Guardian"
+      "Roots",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98549,11 +98695,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Dragon"
     ],
     "themes": [
       "Storm",
-      "Dragon"
+      "Lightning",
+      "Sky"
     ],
     "tagBasis": "reviewed"
   },
@@ -98567,11 +98714,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Dragon"
     ],
     "themes": [
       "Storm",
-      "Dragon"
+      "Lightning",
+      "Sky"
     ],
     "tagBasis": "reviewed"
   },
@@ -98585,11 +98733,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Abyss"
+      "Chasm",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -98603,11 +98752,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Abyss"
+      "Chasm",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -98621,11 +98771,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
       "Celestial",
-      "Sun"
+      "Radiant",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98639,11 +98790,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
       "Celestial",
-      "Sun"
+      "Radiant",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98657,11 +98809,12 @@
       }
     ],
     "types": [
-      "Water"
+      "Monstrosity"
     ],
     "themes": [
       "Ocean",
-      "Primordial"
+      "Primal",
+      "Water"
     ],
     "tagBasis": "reviewed"
   },
@@ -98675,11 +98828,12 @@
       }
     ],
     "types": [
-      "Earth"
+      "Giant"
     ],
     "themes": [
       "Stone",
-      "Primordial"
+      "Primal",
+      "Earth"
     ],
     "tagBasis": "reviewed"
   },
@@ -98693,11 +98847,12 @@
       }
     ],
     "types": [
-      "Light"
+      "Celestial"
     ],
     "themes": [
       "Celestial",
-      "Star"
+      "Space",
+      "Light"
     ],
     "tagBasis": "reviewed"
   },
@@ -98711,11 +98866,12 @@
       }
     ],
     "types": [
-      "Arcane"
+      "Monstrosity"
     ],
     "themes": [
       "Time",
-      "Hunt"
+      "Arcane",
+      "Primal"
     ],
     "tagBasis": "reviewed"
   },
@@ -98729,11 +98885,12 @@
       }
     ],
     "types": [
-      "Dark"
+      "Aberration"
     ],
     "themes": [
       "Void",
-      "Sun"
+      "Darkness",
+      "Radiant"
     ],
     "tagBasis": "reviewed"
   },
@@ -98747,11 +98904,12 @@
       }
     ],
     "types": [
-      "Ice"
+      "Dragon"
     ],
     "themes": [
-      "Dragon",
-      "Primordial"
+      "Ice",
+      "Primal",
+      "Snow"
     ],
     "tagBasis": "reviewed"
   },
@@ -98765,11 +98923,12 @@
       }
     ],
     "types": [
-      "Nature"
+      "Plant"
     ],
     "themes": [
       "Forest",
-      "Primordial"
+      "Primal",
+      "Roots"
     ],
     "tagBasis": "reviewed"
   },
@@ -98783,11 +98942,12 @@
       }
     ],
     "types": [
-      "Lightning"
+      "Elemental"
     ],
     "themes": [
       "Storm",
-      "Primordial"
+      "Primal",
+      "Lightning"
     ],
     "tagBasis": "reviewed"
   },
@@ -98801,11 +98961,11 @@
       }
     ],
     "types": [
-      "Neutral"
+      "Giant"
     ],
     "themes": [
       "Primal",
-      "Giant"
+      "Giant-scale"
     ],
     "tagBasis": "reviewed"
   },
@@ -98819,11 +98979,12 @@
       }
     ],
     "types": [
-      "Fire"
+      "Elemental"
     ],
     "themes": [
-      "Rebirth",
-      "Primordial"
+      "Radiant",
+      "Primal",
+      "Ash"
     ],
     "tagBasis": "reviewed"
   }

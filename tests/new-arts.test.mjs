@@ -9,22 +9,22 @@ const ranks = ['F','D','C','B','A','S'];
 const rankRarity = { F:'Common', D:'Uncommon', C:'Rare', B:'VeryRare', A:'Legendary', S:'Unique' };
 const books = ITEMS.filter((item) => item.variants[0]?.category === 'SkillBook');
 const expected = [
-  'Blood Manipulation: Shield', 'Blood Manipulation: Tendrils', 'Blood Manipulation: Bound Wounds',
-  'Hellfire Winds', 'Hellfire Spire', 'Misty Day', 'Shattering',
+  'Blood Manipulation: Shield', 'Blood Manipulation: Tendrils',
+  'Hellfire Spire',
   'Pebble Shot', 'Boundless massacre', 'Lethal Punisher', 'Gale Slash', 'Rock Smasher',
   'Collision Counter', 'Apocalypse', 'Catastrophe', 'Armageddom',
   'Infighting', 'Inverse Gravity: Self', 'Climax Booster', 'Substitution Log',
   ...['Wolf','Tiger','Boar','Bear','Eagle','Crocodile','Gorilla','Panther','Rhinoceros'].map((name) => `Beast Transformation: ${name}`),
   ...['Tyrant King','Sky Terror','Saberfang','Thunderhorn','Stoneback','Deepjaw','Mammoth Lord'].map((name) => `Ancient Transformation: ${name}`),
-  ...['Red Dragon','Blue Dragon','Black Dragon','White Dragon','Green Dragon','Gold Dragon','Silver Dragon','Bronze Dragon','Storm Drake','Wyvern','Sea Drake','Magma Drake'].map((name) => `Draconic Transformation: ${name}`),
+  ...['Red Dragon','Blue Dragon','Black Dragon','Green Dragon','Gold Dragon','Silver Dragon','Bronze Dragon','Storm Drake','Wyvern','Sea Drake','Magma Drake'].map((name) => `Draconic Transformation: ${name}`),
   ...['Phoenix','Unicorn','Griffin','Chimera','Basilisk','Manticore','Kirin','Thunderbird','Cerberus'].map((name) => `Mythical Transformation: ${name}`),
   ...['World Serpent','Abyssal Leviathan','First Dragon','World Turtle','Celestial Behemoth','Sun Eater','Void Maw'].map((name) => `Primordial Transformation: ${name}`),
   'Moon Bounce', 'Hot Start', 'Unbreakable', 'Karmic Embrace', "Cat's Eye",
 ];
 
 test('all requested Art families exist exactly once and have the correct rank floor', () => {
-  assert.equal(NEW_ART_FAMILIES.length, 129);
-  assert.equal(NEW_ART_ITEMS.length, 688);
+  assert.equal(NEW_ART_FAMILIES.length, 123);
+  assert.equal(NEW_ART_ITEMS.length, 654);
   assert.deepEqual(NEW_ART_FAMILIES.slice(0, expected.length).map((family) => family.name), expected);
   assert.equal(new Set(expected).size, expected.length);
   for (const family of NEW_ART_FAMILIES) {
@@ -45,7 +45,29 @@ test('one correctly rated Skill Book exists for every new Art family', () => {
     assert.deepEqual(matching[0].types, family.types);
     assert(family.themes.every((theme) => matching[0].themes.includes(theme)));
   }
-  assert.equal(books.length, 242);
+  assert.equal(books.length, 296);
+});
+
+test('summons retain 210 rank records and one book per family', () => {
+  const summons = ITEMS.filter((item) => item.name.startsWith('Summon ')
+    && item.variants.some((variant) => variant.category === 'BoostArt'));
+  const families = new Set(summons.map((item) => item.name.replace(/ [FDCBAS]$/, '')));
+  assert.equal(summons.length, 210);
+  assert.equal(families.size, 60);
+  for (const name of families) {
+    assert.equal(books.filter((item) => item.teachesArt.name === name).length, 1, name);
+  }
+});
+
+test('retired Arts have neither ranks nor Skill Books', () => {
+  const retired = new Set([
+    'Blood Manipulation: Bound Wounds', 'Hellfire Winds', 'Misty Day', 'Shattering',
+    'Draconic Transformation: White Dragon', 'Blindspot Vision',
+  ]);
+  for (const item of ITEMS) {
+    const name = item.teachesArt?.name ?? item.name.replace(/ [FDCBAS]$/, '');
+    assert(!retired.has(name), item.name);
+  }
 });
 
 test('higher-rarity Skill Books remain eligible in chest and matching crystal pools', () => {

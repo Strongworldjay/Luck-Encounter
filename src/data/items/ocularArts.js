@@ -44,7 +44,7 @@ const passives = [
   ['Heat Sight', 'Lava'], ['Blood Sight', 'Blood'],
   ['Spirit Sight', 'Ethereal'], ['Weakness Sight', 'Primal'],
   ["Predator's Vision", 'Primal', 'Beast'],
-  ['Peripheral Mastery', 'Primal'], ['Blindspot Vision', 'Shadow'],
+  ['Peripheral Mastery', 'Primal'],
   ['Death Perception', 'Necrotic'], ['Threadsight', 'Web'],
   ['Farsight', 'Sky'], ['Aether Sight', 'Arcane'],
   ['Veilpiercer', 'Illusion'], ['Truesight', 'Light'],
